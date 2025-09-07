@@ -13,7 +13,7 @@ const LoginPage = () => {
         console.log('Logging in with:', { email, password });
         
         // On successful auth from backend:
-        login();
+        login(email,password);
         navigate('/');
     };
 
